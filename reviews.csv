@@ -1,0 +1,11 @@
+review,sentiment
+"The movie was amazing",Positive
+"I loved this movie",Positive
+"Excellent acting and story",Positive
+"The movie was fantastic",Positive
+"The acting was excellent",Positive
+"The movie was boring",Negative
+"I hated this movie",Negative
+"Very poor acting",Negative
+"The story was terrible",Negative
+"Worst movie ever",Negative 
